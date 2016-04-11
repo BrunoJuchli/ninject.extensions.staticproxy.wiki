@@ -17,7 +17,8 @@ Bind any interface (marked with `[StaticProxy]`-attribute) as follows:
 
 returns the result of the following resolution:
 
-    kernel.Get<IFoo>(new TypeMatchingConstructorArgument(typeof(string), (ctx, target) => parameter, false));
+    kernel.Get<IFoo>(new TypeMatchingConstructorArgument(
+        typeof(string), (ctx, target) => parameter, false));
 
 # Parameter Injection
 ## Inject Constructor Argument Matching a Type
@@ -30,7 +31,8 @@ returns the result of the following resolution:
 
 returns the result of the following resolution:
 
-    kernel.Get<IFoo>(new TypeMatchingConstructorArgument(typeof(string), (ctx, target) => parameter, true));
+    kernel.Get<IFoo>(new TypeMatchingConstructorArgument(
+        typeof(string), (ctx, target) => parameter, true));
 
 ## Inject Constructor Argument Matching a Parameter Name
 
